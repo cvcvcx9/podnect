@@ -1,4 +1,4 @@
-# PodLink - 갤럭시 에어팟 자동 연결 앱
+# Podnect - 갤럭시 에어팟 자동 연결 앱
 
 갤럭시에서 에어팟(AirPods)이 자동으로 연결되지 않을 때 쓰는 안드로이드 앱입니다. 에어팟을 케이스에서 꺼내면 폰에 자동으로 연결합니다. [English](#english)
 
@@ -29,7 +29,7 @@
 
 필요한 것: Android 12 이상, 블루투스 설정에 이미 등록한 AirPods.
 
-1. [Releases](../../releases)에서 `PodLink-x.x.apk`를 받으십시오.
+1. [Releases](../../releases)에서 `Podnect-x.x.apk`를 받으십시오.
 2. 받은 파일을 여십시오. 폰이 물으면 "출처를 알 수 없는 앱" 설치를 허용하십시오.
 3. 앱을 열고 "근처 기기" 권한을 허용하십시오. 이 권한은 꼭 필요합니다.
 4. 안내에 따라 배터리 "제한 없음", 알림, "다른 앱 위에 표시"를 켜십시오. 나중에 켜도 됩니다.
@@ -42,7 +42,7 @@
 
 스토어가 아닌 곳에서 받은 앱이라 설치할 때 확인 화면이 두 번 나올 수 있습니다.
 
-1. **설치 전, Google Play 프로텍트:** 앱 검사를 권하면 검사하십시오. PodLink 1.1은 2026년 12월 17일 Galaxy S24+에서 검사를 통과했습니다.
+1. **설치 전, Google Play 프로텍트:** 앱 검사를 권하면 검사하십시오. 이전 이름인 PodLink 1.1은 2026년 12월 17일 Galaxy S24+에서 검사를 통과했습니다. 이름을 바꾼 Podnect 1.2의 검사 결과는 아직 확인하지 않았습니다.
 2. **설치 후, 갤럭시:** "잠재적으로 유해한 앱 감지됨"이라는 경고가 나올 수 있습니다. 위와 같은 폰에서도 Google 검사를 통과한 뒤에 나왔습니다. 삼성이 이 앱을 어떤 기준으로 골랐는지는 확인하지 못했습니다.
 
 경고를 무시하기 전에 아래를 확인하십시오.
@@ -86,24 +86,24 @@
 
 이 저장소에는 설명 문서와 설치 파일만 있습니다. 소스 코드는 공개하지 않습니다.
 
-PodLink는 Apple과 관계가 없습니다. AirPods는 Apple Inc.의 상표입니다.
+Podnect는 Apple과 관계가 없습니다. AirPods는 Apple Inc.의 상표입니다.
 
 ---
 
 ## English
 
-**AirPods not connecting automatically to your Samsung Galaxy or Android phone?** PodLink connects them when you take them out of the case, so you do not have to open Bluetooth settings every time.
+**AirPods not connecting automatically to your Samsung Galaxy or Android phone?** Podnect connects them when you take them out of the case, so you do not have to open Bluetooth settings every time.
 
 **This is a test build.** It has only been checked on a Galaxy S24+ (Android 17) with AirPods Pro 3. Please report how it works on other models in [Issues](../../issues).
 
 **Install** (Android 12 or later, AirPods already paired in Bluetooth settings)
 
-1. Download `PodLink-x.x.apk` from [Releases](../../releases) and open it. Allow installing unknown apps if asked.
+1. Download `Podnect-x.x.apk` from [Releases](../../releases) and open it. Allow installing unknown apps if asked.
 2. Open the app and allow "Nearby devices" (required). Then set battery usage to "Unrestricted" and allow the alert permissions.
 3. Check that the app shows your AirPods, or choose another device.
 4. Put the AirPods in the case, close the lid, wait 20 seconds, then take them out.
 
-**"Potentially harmful app" warning:** Samsung phones may show this after installation. Version 1.1 passed the Google Play Protect scan on a Galaxy S24+ on 17 December 2026, and the Samsung warning still appeared. I do not know the exact rule Samsung uses. Continue only if you downloaded the file from this repository and its SHA-256 matches the one in Releases. If you are not sure, remove the app. You do not need to turn off any security feature for this warning.
+**"Potentially harmful app" warning:** Samsung phones may show this after installation. Version 1.1, released under the old name PodLink, passed the Google Play Protect scan on a Galaxy S24+ on 17 December 2026, and the Samsung warning still appeared. The renamed version 1.2 has not been checked yet. I do not know the exact rule Samsung uses. Continue only if you downloaded the file from this repository and its SHA-256 matches the one in Releases. If you are not sure, remove the app. You do not need to turn off any security feature for this warning.
 
 **Known limits**
 
@@ -113,4 +113,4 @@ PodLink는 Apple과 관계가 없습니다. AirPods는 Apple Inc.의 상표입�
 
 The app has no internet permission. See [Privacy](PRIVACY.md#english). The source code is not published.
 
-PodLink is not affiliated with Apple. AirPods is a trademark of Apple Inc.
+Podnect is not affiliated with Apple. AirPods is a trademark of Apple Inc.

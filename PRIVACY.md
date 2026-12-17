@@ -1,6 +1,6 @@
 # 개인정보 안내
 
-PodLink는 개인정보를 폰 밖으로 보내지 않습니다. 앱에 인터넷 권한이 없습니다.
+Podnect는 개인정보를 폰 밖으로 보내지 않습니다. 앱에 인터넷 권한이 없습니다.
 
 폰 안에만 저장하는 것:
 
@@ -17,7 +17,7 @@ PodLink는 개인정보를 폰 밖으로 보내지 않습니다. 앱에 인터�
 
 ## English
 
-PodLink does not send personal data off the phone. The app has no internet permission.
+Podnect does not send personal data off the phone. The app has no internet permission.
 
 Stored on the phone only: the Bluetooth address and model number of the AirPods you chose, the last battery values, app settings and timing values, and the last 60 activity lines. Those lines may include the names of other Bluetooth audio devices connected to the phone. Everything is deleted when you uninstall the app.
 
