@@ -2,6 +2,10 @@
 
 갤럭시에서 에어팟(AirPods)이 자동으로 연결되지 않을 때 쓰는 안드로이드 앱입니다. 에어팟을 케이스에서 꺼내면 폰에 자동으로 연결합니다. [English](#english)
 
+### [⬇ Podnect 1.2 APK 바로 받기](https://github.com/cvcvcx9/podnect/releases/download/v1.2/Podnect-1.2.apk)
+
+설치 전에 [설치 방법](#설치)을 읽어 주십시오.
+
 > **시험판입니다.** 지금까지 Galaxy S24+(Android 17)와 AirPods Pro 3에서만 확인했습니다. 다른 기종에서 써 본 결과를 [Issues](../../issues)에 알려 주십시오.
 
 <p>
@@ -29,7 +33,7 @@
 
 필요한 것: Android 12 이상, 블루투스 설정에 이미 등록한 AirPods.
 
-1. [Releases](../../releases)에서 `Podnect-x.x.apk`를 받으십시오.
+1. [Podnect-1.2.apk](https://github.com/cvcvcx9/podnect/releases/download/v1.2/Podnect-1.2.apk)를 받으십시오. 다른 버전은 [Releases](../../releases)에 있습니다.
 2. 받은 파일을 여십시오. 폰이 물으면 "출처를 알 수 없는 앱" 설치를 허용하십시오.
 3. 앱을 열고 "근처 기기" 권한을 허용하십시오. 이 권한은 꼭 필요합니다.
 4. 안내에 따라 배터리 "제한 없음", 알림, "다른 앱 위에 표시"를 켜십시오. 나중에 켜도 됩니다.
@@ -98,7 +102,7 @@ Podnect는 Apple과 관계가 없습니다. AirPods는 Apple Inc.의 상표입�
 
 **Install** (Android 12 or later, AirPods already paired in Bluetooth settings)
 
-1. Download `Podnect-x.x.apk` from [Releases](../../releases) and open it. Allow installing unknown apps if asked.
+1. Download [Podnect-1.2.apk](https://github.com/cvcvcx9/podnect/releases/download/v1.2/Podnect-1.2.apk) and open it. Other versions are in [Releases](../../releases). Allow installing unknown apps if asked.
 2. Open the app and allow "Nearby devices" (required). Then set battery usage to "Unrestricted" and allow the alert permissions.
 3. Check that the app shows your AirPods, or choose another device.
 4. Put the AirPods in the case, close the lid, wait 20 seconds, then take them out.
