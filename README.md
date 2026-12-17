@@ -1,6 +1,6 @@
-# PodLink
+# PodLink - 갤럭시 에어팟 자동 연결 앱
 
-AirPods를 케이스에서 꺼내면 안드로이드 폰에 자동으로 연결하는 앱입니다. [English](#english)
+갤럭시에서 에어팟(AirPods)이 자동으로 연결되지 않을 때 쓰는 안드로이드 앱입니다. 에어팟을 케이스에서 꺼내면 폰에 자동으로 연결합니다. [English](#english)
 
 > **시험판입니다.** 지금까지 Galaxy S24+(Android 17)와 AirPods Pro 3에서만 확인했습니다. 다른 기종에서 써 본 결과를 [Issues](../../issues)에 알려 주십시오.
 
@@ -9,6 +9,14 @@ AirPods를 케이스에서 꺼내면 안드로이드 폰에 자동으로 연결�
   <img src="images/settings.png" width="260" alt="설정 화면">
 </p>
 <img src="images/card.png" width="360" alt="연결되면 화면 아래에 뜨는 배터리 카드">
+
+## 이런 문제가 있을 때 쓰십시오
+
+- 에어팟을 케이스에서 꺼내도 갤럭시에 자동 연결이 안 됩니다.
+- 매번 블루투스 설정을 열어 에어팟을 직접 눌러야 연결됩니다.
+- 맥이나 아이패드에서 에어팟을 쓴 뒤에 갤럭시로 다시 연결되지 않습니다.
+
+소리 끊김, 작은 음량, 통화 마이크 문제는 이 앱으로 해결되지 않습니다.
 
 ## 하는 일
 
@@ -69,7 +77,7 @@ PodLink는 Apple과 관계가 없습니다. AirPods는 Apple Inc.의 상표입�
 
 ## English
 
-PodLink connects your AirPods to your Android phone when you take them out of the case.
+**AirPods not connecting automatically to your Samsung Galaxy or Android phone?** PodLink connects them when you take them out of the case, so you do not have to open Bluetooth settings every time.
 
 **This is a test build.** It has only been checked on a Galaxy S24+ (Android 17) with AirPods Pro 3. Please report how it works on other models in [Issues](../../issues).
 
