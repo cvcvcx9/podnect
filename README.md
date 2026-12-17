@@ -38,6 +38,21 @@
 
 갤럭시에서 설치가 막히면 설정에서 "보안 위험 자동 차단"이 켜져 있는지 확인하십시오. 이 기능을 끄면 다른 앱의 설치도 막지 않게 되므로, 설치한 뒤 다시 켜십시오.
 
+### "잠재적으로 유해한 앱 감지됨" 경고가 나올 때
+
+스토어가 아닌 곳에서 받은 앱이라 설치할 때 확인 화면이 두 번 나올 수 있습니다.
+
+1. **설치 전, Google Play 프로텍트:** 앱 검사를 권하면 검사하십시오. PodLink 1.1은 2026년 12월 17일 Galaxy S24+에서 검사를 통과했습니다.
+2. **설치 후, 갤럭시:** "잠재적으로 유해한 앱 감지됨"이라는 경고가 나올 수 있습니다. 위와 같은 폰에서도 Google 검사를 통과한 뒤에 나왔습니다. 삼성이 이 앱을 어떤 기준으로 골랐는지는 확인하지 못했습니다.
+
+경고를 무시하기 전에 아래를 확인하십시오.
+
+- 이 저장소의 [Releases](../../releases)에서 직접 받은 파일입니까? 메신저나 문자로 받은 파일이면 설치하지 마십시오.
+- 파일의 SHA-256 값이 Releases에 적힌 값과 같습니까?
+- 앱이 요구하는 [권한](#권한)이 이해됩니까?
+
+확인한 뒤에도 쓰고 싶으면 경고 화면에서 앱을 삭제하지 않고 계속하십시오. 확실하지 않으면 삭제하십시오. 이 경고 때문에 Play 프로텍트나 갤럭시의 보안 기능을 끌 필요는 없습니다.
+
 자동 업데이트는 없습니다. 새 버전은 Releases에서 받아 덮어 설치하십시오. 설정은 유지됩니다.
 
 ## 알려진 한계
@@ -87,6 +102,8 @@ PodLink는 Apple과 관계가 없습니다. AirPods는 Apple Inc.의 상표입�
 2. Open the app and allow "Nearby devices" (required). Then set battery usage to "Unrestricted" and allow the alert permissions.
 3. Check that the app shows your AirPods, or choose another device.
 4. Put the AirPods in the case, close the lid, wait 20 seconds, then take them out.
+
+**"Potentially harmful app" warning:** Samsung phones may show this after installation. Version 1.1 passed the Google Play Protect scan on a Galaxy S24+ on 17 December 2026, and the Samsung warning still appeared. I do not know the exact rule Samsung uses. Continue only if you downloaded the file from this repository and its SHA-256 matches the one in Releases. If you are not sure, remove the app. You do not need to turn off any security feature for this warning.
 
 **Known limits**
 
